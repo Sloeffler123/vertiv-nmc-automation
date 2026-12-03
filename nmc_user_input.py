@@ -24,7 +24,7 @@ def user_input():
         ip_address = input("Enter ip address ").strip(),
         prefix = int(input("Enter subnet mask prefix ")),
         route = input("Enter gateway ").strip(),
-        new_password = input("Enter BIT password ").strip(),
+        new_password = input("Enter password ").strip(),
         site_id = input("Enter site id ").strip(),
         email_from_address = f"{system_name}@test.com",
         custom_email_subject = f"{system_name}",
