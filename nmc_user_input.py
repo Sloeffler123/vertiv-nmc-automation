@@ -26,7 +26,7 @@ def user_input():
         route = input("Enter gateway ").strip(),
         new_password = input("Enter BIT password ").strip(),
         site_id = input("Enter site id ").strip(),
-        email_from_address = f"{system_name}@alerts.bridgeheadit.com",
+        email_from_address = f"{system_name}@test.com",
         custom_email_subject = f"{system_name}",
         ups_name = system_name,
         http_protocol = input("Enter current http protocol used in the ip ").strip()
